@@ -22,6 +22,10 @@ public class JoHeSchedulerApplication {
     public String helloWorld2(@RequestParam(value="message", defaultValue = "Gaylien Swarm is NOT gay") String msg) {
         return "the message is " + msg;
     }
+    @GetMapping("/animal")
+    public String animal(@RequestParam(value="type", defaultValue = "hest") String animalMsg) {
+        return "Joel er en snel " + animalMsg + "!";
+    }
 }
 
 
